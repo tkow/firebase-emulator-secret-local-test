@@ -18,7 +18,7 @@ const tasks_1 = require("firebase-functions/v2/tasks");
 // prepare .env.local contains them and can overried them with .secret.local files
 // in `dist` folder which deployed to emulator, it should work like a next line.
 // const secretValue = defineSecret("FOO_BAR");
-const secretValue = (0, params_1.defineSecret)("demo-project-secret");
+const secretValue = (0, params_1.defineSecret)("FOO_BAR");
 exports.example = (0, tasks_1.onTaskDispatched)({
     memory: '512MiB',
     cpu: 1,

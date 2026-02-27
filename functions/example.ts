@@ -7,7 +7,7 @@ import { onTaskDispatched, Request } from "firebase-functions/v2/tasks";
 // prepare .env.local contains them and can overried them with .secret.local files
 // in `dist` folder which deployed to emulator, it should work like a next line.
 // const secretValue = defineSecret("FOO_BAR");
-const secretValue = defineSecret("demo-project-secret");
+const secretValue = defineSecret("FOO_BAR");
 
 type RequestArgs = {
   cache?: boolean;
